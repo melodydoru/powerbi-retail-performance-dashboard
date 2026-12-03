@@ -45,7 +45,7 @@ The report was designed around the questions a VP of Sales asked in a stakeholde
 
 | Inventory | Product Detail (drill-through) |
 |---|---|
-| ![Inventory](screenshots/05-inventory.png) | ![Product Detail](screenshots/07-product-detail.png) |
+| ![Inventory](screenshots/05-inventory.png) | ![Product Detail](screenshots/07-productdetail.png) |
 
 | Sales | Customers |
 |---|---|
